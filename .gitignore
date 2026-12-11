@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# personal data: CV facts, answers, applications, contacts (never share these)
+profile.json
+faq.json
+profiles/
+*_CV.md
+CV_TODO.md
+*.pdf
+output/
+outreach/
+reports/
+logs/
+jobs.db
+jobs.db-*
+learned_weights.json
+*.backup.*
+debug_*_dump.json
+debug_*.txt
+*.png
+*.html
+
+# local runtime
+.chrome-profile/
+archive/
+node_modules/
+*.log
+.DS_Store

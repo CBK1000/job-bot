@@ -1,0 +1,127 @@
+{
+  "candidateId": "your-id",
+  "name": "Your Full Name",
+  "headline": "Your headline",
+  "yearsExperience": 6,
+  "location": "City, Country",
+  "timezone": "UTC",
+  "openToRelocation": false,
+  "workAuth": "Describe your work authorization and location.",
+  "contact": {
+    "email": "you@example.com",
+    "phone": "+000 000 0000",
+    "linkedin": "",
+    "portfolio": "",
+    "github": "",
+    "location": "City, Country"
+  },
+  "currentRole": {
+    "title": "Your Job Title",
+    "company": "Your Employer"
+  },
+  "summary": "Replace with a short summary of your own experience.",
+  "skills": {
+    "core": [
+      "Replace with your skills"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Your Job Title",
+      "company": "Your Employer",
+      "industry": "Industry",
+      "start": "YYYY-MM",
+      "end": null,
+      "bullets": [
+        "Replace with a real, verifiable accomplishment."
+      ]
+    }
+  ],
+  "certifications": [],
+  "education": [
+    {
+      "degree": "Your Degree",
+      "institution": "Your Institution",
+      "year": null
+    }
+  ],
+  "preferences": {
+    "roles": [
+      "Cybersecurity Engineer",
+      "Security Engineer",
+      "Application Security Engineer",
+      "Product Security Engineer",
+      "Cloud Security Engineer",
+      "DevSecOps Engineer",
+      "Information Security Engineer",
+      "Security Analyst",
+      "Penetration Tester",
+      "Offensive Security Consultant",
+      "Red Team Operator",
+      "Security Researcher",
+      "Vulnerability Researcher",
+      "Security Consultant",
+      "Security Auditor",
+      "GRC Consultant",
+      "Incident Response Analyst",
+      "Threat Detection Engineer",
+      "SOC Analyst",
+      "Security Architect",
+      "Software Engineer (Node.js / Backend)",
+      "Backend Engineer",
+      "Platform Engineer",
+      "DevOps Engineer",
+      "Site Reliability Engineer",
+      "Cloud Engineer",
+      "Engineering Manager",
+      "Technical Lead",
+      "Head of Engineering",
+      "CTO",
+      "Solutions Engineer",
+      "Solutions Architect",
+      "Sales Engineer",
+      "Technical Account Manager",
+      "Technical Support Engineer",
+      "IT Support / Systems Administrator",
+      "Network Engineer",
+      "Technical Program Manager",
+      "Technical Product Manager",
+      "QA / Security Test Engineer",
+      "Compliance Analyst",
+      "Risk Analyst",
+      "Fraud Analyst",
+      "KYC / AML Analyst",
+      "Trust & Safety Analyst"
+    ],
+    "industriesPreferred": [
+      "Fintech",
+      "Financial Services",
+      "Cybersecurity",
+      "SaaS",
+      "Developer Tools",
+      "Cloud",
+      "Web3",
+      "B2B"
+    ],
+    "industriesAvoided": [
+      "Gambling",
+      "Adult",
+      "MLM"
+    ],
+    "remotePolicy": [
+      "remote worldwide",
+      "remote global",
+      "remote EMEA",
+      "remote Africa",
+      "remote anywhere"
+    ],
+    "minSalaryUSD": 0,
+    "contractOK": true,
+    "openToAdjacentFields": true,
+    "openToLowerSeniority": true
+  },
+  "coreFacts": [
+    "you@example.com",
+    "Your Employer"
+  ]
+}
